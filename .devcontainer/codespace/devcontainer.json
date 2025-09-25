@@ -1,0 +1,24 @@
+{
+  // We avoid Dev Container "features" due to frequent slowness/breakage.
+  // Instead we rely on the pre-cached Universal image in Codespaces.
+  // Using a commented image hint keeps the default fast path:
+  // "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "name": "narrative-strategy-game (Codespaces)",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "postCreateCommand": "./.devcontainer/codespace/post-create.sh",
+  "postStartCommand": "./.devcontainer/codespace/post-start.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "bradlc.vscode-tailwindcss",
+        "eamodio.gitlens",
+        "vitest.explorer",
+        "ms-vscode.vscode-typescript-next"
+      ]
+    }
+  },
+  "remoteUser": "codespace"
+}

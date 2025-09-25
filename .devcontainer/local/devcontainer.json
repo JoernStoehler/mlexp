@@ -1,0 +1,33 @@
+{
+  "name": "narrative-strategy-game (Local)",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "mounts": [
+    "source=gh_auth,target=/home/codespace/.config/gh,type=volume",
+    "source=codex_auth,target=/home/codespace/.codex,type=volume",
+    "source=bash_history_data,target=/home/codespace/.bash_history_dir,type=volume",
+    "source=npm_cache,target=/home/codespace/.npm,type=volume"
+  ],
+  "postCreateCommand": "./.devcontainer/local/post-create.sh",
+  "postStartCommand": "./.devcontainer/local/post-start.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "bradlc.vscode-tailwindcss",
+        "eamodio.gitlens",
+        "usernamehw.errorlens",
+        "PKief.material-icon-theme",
+        "onecrayon.theme-quietlight-vsc",
+        "openai.chatgpt",
+        "tamasfe.even-better-toml",
+        "redhat.vscode-yaml",
+        "vitest.explorer",
+        "ms-vscode.vscode-typescript-next"
+      ]
+    }
+  },
+  "remoteUser": "codespace"
+}
